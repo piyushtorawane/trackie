@@ -1,0 +1,76 @@
+/* Main application styling */
+.root {
+    -fx-base: #121212;
+    -fx-background-color: #121212;
+}
+
+/* Text styling */
+.label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Roboto";
+}
+
+/* Button styling */
+.button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px 20px;
+}
+
+.button:hover {
+    -fx-background-color: #45a049;
+}
+
+/* Panel styling */
+.panel {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: #333333;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+}
+
+/* Table styling */
+.table-view {
+    -fx-background-color: #1e1e1e;
+    -fx-table-cell-border-color: #333333;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2d2d2d;
+}
+
+.table-view .table-column {
+    -fx-alignment: CENTER;
+}
+
+/* Input field styling */
+.text-field {
+    -fx-background-color: #2d2d2d;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #888888;
+    -fx-border-color: #333333;
+    -fx-border-radius: 3px;
+}
+
+/* Chart styling */
+.chart {
+    -fx-background-color: #1e1e1e;
+}
+
+.chart-plot-background {
+    -fx-background-color: #2d2d2d;
+}
+
+.chart-series-line {
+    -fx-stroke: #4CAF50;
+    -fx-stroke-width: 2px;
+}
+
+/* Title styling */
+.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4CAF50;
+}

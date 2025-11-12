@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox spacing="20.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="300.0" styleClass="panel">
+               <children>
+                  <Label styleClass="title" text="Total Income" />
+                  <Label fx:id="totalIncomeLabel" styleClass="amount" text="\$0.00" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="300.0" styleClass="panel">
+               <children>
+                  <Label styleClass="title" text="Total Expenses" />
+                  <Label fx:id="totalExpensesLabel" styleClass="amount" text="\$0.00" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="300.0" styleClass="panel">
+               <children>
+                  <Label styleClass="title" text="Current Balance" />
+                  <Label fx:id="balanceLabel" styleClass="amount" text="\$0.00" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </HBox>
+      <HBox spacing="20.0">
+         <children>
+            <VBox prefHeight="400.0" prefWidth="600.0" styleClass="panel">
+               <children>
+                  <Label styleClass="title" text="Expense by Category" />
+                  <PieChart fx:id="categoryPieChart" prefHeight="350.0" prefWidth="560.0" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </VBox>
+            <VBox prefHeight="400.0" prefWidth="600.0" styleClass="panel">
+               <children>
+                  <Label styleClass="title" text="Monthly Summary" />
+                  <BarChart fx:id="monthlyBarChart" prefHeight="350.0" prefWidth="560.0">
+                    <xAxis>
+                      <CategoryAxis side="BOTTOM" />
+                    </xAxis>
+                    <yAxis>
+                      <NumberAxis side="LEFT" />
+                    </yAxis>
+                  </BarChart>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </HBox>
+      <HBox alignment="CENTER_RIGHT" spacing="10.0">
+         <children>
+            <Button fx:id="addTransactionButton" mnemonicParsing="false" text="Add Transaction" />
+            <Button fx:id="viewReportsButton" mnemonicParsing="false" text="View Reports" />
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </HBox>
+   </children>
+</VBox>
